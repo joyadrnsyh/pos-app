@@ -13,7 +13,7 @@ const CartItem = ({ item }) => {
       <div className="flex items-center gap-2">
         <p>Rp {item.price * item.quantity}</p>
         <button
-          className="bg-red-500 text-white px-2 py-1 rounded hover:bg-red-600"
+          className="bg-red-500 text-white px-2 py-1 rounded-sm hover:bg-red-600"
           onClick={() => removeFromCart(item.id)}
         >
           Remove

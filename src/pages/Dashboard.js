@@ -19,12 +19,12 @@ const Dashboard = () => {
           ))}
         </div>
 
-        <div className="border p-4 rounded max-w-md">
+        <div className="border p-4 rounded-sm max-w-md">
           <h2 className="text-xl font-semibold mb-3">Cart</h2>
           {cart.length === 0 ? <p>Cart is empty</p> : cart.map(item => <CartItem key={item.id} item={item} />)}
           <h3 className="mt-3 font-bold">Total: Rp {totalPrice}</h3>
           {cart.length > 0 && (
-            <button className="mt-2 w-full bg-green-500 text-white py-2 rounded hover:bg-green-600">
+            <button className="mt-2 w-full bg-green-500 text-white py-2 rounded-sm hover:bg-green-600">
               Checkout
             </button>
           )}
